@@ -1,0 +1,17 @@
+# WRAP   - берём сообщение, которое сформировал CMI, и добавляем к нему клик/подсказку
+# CUSTOM - полностью заменяем сообщение на своё (MiniMessage, <player> = ник)
+join:
+  enabled: true
+  mode: WRAP
+  custom-message: "<yellow>+ <white><player> <yellow>зашёл на сервер"
+  # SUGGEST_COMMAND - команда вставится в поле чата
+  # RUN_COMMAND     - команда выполнится сразу
+  click-action: SUGGEST_COMMAND
+  command: "/hi <player>"
+  hover: "<gray>Нажмите, чтобы поприветствовать <white><player>"
+
+quit:
+  enabled: true
+  mode: WRAP
+  custom-message: "<yellow>- <white><player> <yellow>вышел с сервера"
+  hover: ""

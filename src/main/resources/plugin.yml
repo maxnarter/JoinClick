@@ -1,0 +1,12 @@
+name: JoinClick
+version: 1.0.0
+main: dev.joinclick.JoinClick
+api-version: '1.21'
+softdepend: [CMI]
+commands:
+  joinclick:
+    description: Перезагрузка конфига JoinClick
+    usage: /joinclick
+permissions:
+  joinclick.reload:
+    default: op
